@@ -1,3 +1,5 @@
+# Dung dịch hồ nước trị mụn là gì? Tác dụng của hồ nước bôi da có tốt không
+
 ## Dung dịch hồ nước trị mụn là gì?
 - Dung dịch hồ nước trị mụn là một loại thuốc bôi ngoài da có các thành phần gờm: Oxít kẽm, glycerin, bột tal vô khuẩn, có khả năng sát khuẩn làm giảm nhờn trị các bệnh ngoài da như xây sướt, ngứa, chàm... và gần đây tác dụng của hộ nước còn được biết đến có khả năng trị mụn.
 
